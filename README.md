@@ -10,13 +10,17 @@ Teachers and college staff spend a lot of time sending the same announcements, s
 
 ## Features
 
-- Secure login for authorised college staff
-- WhatsApp Web connection through QR login
-- Send a message with an optional image to many students in one click
-- Add numbers manually, from Excel/CSV files, or extract them from an image using OCR
-- Automatic number cleaning: standardises numbers to +91, removes invalid entries and duplicates
-- Adjustable delays between messages
-- Log and status of successful and failed messages
+- Secure staff login — wrong password shows Access Denied
+- WhatsApp Web QR login — no need to save student contacts
+- Send a message with an attached image (poster, timetable, notice)
+- Three ways to add numbers — manual entry, Excel/CSV upload, and OCR extraction from an image
+- Automatic cleaning — invalid and duplicate numbers are removed and numbers are formatted to +91
+- One-click bulk sending with a 12-second gap between messages
+- Stop pauses sending and Continue resumes from the same number
+- Log shows every step and Status shows tick for success and cross for failure
+- Download the Excel status report to retry failed numbers
+- Help screen with Timer Settings for the gap between messages
+- No paid WhatsApp Business API — built with open-source Python libraries
 
 ## Screenshots
 
