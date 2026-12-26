@@ -104,11 +104,3 @@ Teachers and college staff spend a lot of time sending the same announcements, s
 
 In the paper's test, messages were sent to 50 contacts in about 10 minutes (around 12 seconds per message).
 
-## Team
-
-- Sayam Anas Bidre
-- Aishwarya Jamdhade
-- Manasi Ratnaparakhe
-
-Guided by Shailesh Patil and Harshada Gore.
-Department of Mathematics, Dr. D. Y. Patil Arts, Commerce & Science College, Pimpri, Pune.
